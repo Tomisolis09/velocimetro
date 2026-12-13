@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Velocímetro GPS</string>
+    <string name="channel_name">Medición de velocidad</string>
+    <string name="searching">Buscando señal GPS…</string>
+    <string name="bubble_hidden">Burbuja oculta. Actívala de nuevo desde la app.</string>
+    <string name="stop">Detener</string>
+</resources>
